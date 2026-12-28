@@ -1,0 +1,13 @@
+B2BMINT CASE STUDY — WHAT TO OPEN
+
+1. THE WEBSITE (double-click, no install needed)
+   open-me/index.html   ← open this in Chrome. Keep the open-me folder intact.
+
+2. BEHANCE FILES
+   behance/cover/                 project cover images (PNG)
+   behance/presentation-graphics/ boards 01-09 (PNG), upload in order
+
+3. PUBLISH THE WEBSITE ON GITHUB PAGES
+   See README.md. Push this whole folder to GitHub and set Pages source to "GitHub Actions".
+
+Do NOT open behance/_render-template/boards-source.html. It is only a render template.
